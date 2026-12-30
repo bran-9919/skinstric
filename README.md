@@ -2,7 +2,7 @@
 
 Skinstric AI is a front-end recreation of the Skinstric skin-analysis flow for Brandon's FES Work Experience 3 virtual internship.
 
-This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation.
+This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed.
 
 ## Setup
 
@@ -50,11 +50,18 @@ npm run preview
 - [x] Letters-only validation with spaces, hyphens, apostrophes, and periods
 - [x] Inline errors that block advancing until the value is valid
 - [x] Name and location kept in app state
-- [ ] Phase 1 API POST, localStorage, and final Back/Proceed (Day 3)
+
+## Day 3 checklist
+
+- [x] POST `{ name, location }` to the Phase 1 API after a valid city submit
+- [x] Loading state, success state, and retry message on failure
+- [x] Name, location, and API response saved to localStorage and rehydrated
+- [x] Back returns to the previous screen; Proceed appears after a successful submit
+- [x] Placeholder `/result` route for the Day 4 upload page
+- [x] Day 2 validation and GitHub Pages setup kept in place
 
 ## Later phases
 
-- Day 3: Phase 1 API POST, localStorage, Back/Proceed
 - Days 4-8: Phase 2 image upload and demographics
 - Days 9-12: Phase 3 selfie capture
 - Days 13-14: polish and README
