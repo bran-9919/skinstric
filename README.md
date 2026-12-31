@@ -2,7 +2,7 @@
 
 Skinstric AI is a front-end recreation of the Skinstric skin-analysis flow for Brandon's FES Work Experience 3 virtual internship.
 
-This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed. Day 4 starts Phase 2 with gallery upload and the Phase 2 API.
+This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed. Day 4 starts Phase 2 with gallery upload and the Phase 2 API. Day 5 adds the Phase 2 analysis menu.
 
 ## Setup
 
@@ -66,12 +66,22 @@ npm run preview
 - [x] Gallery file picker converts the image to base64 and POSTs it to Phase 2
 - [x] Preparing-analysis loading state and retry message on failure
 - [x] Demographic scores stored in app state and localStorage
-- [x] Successful upload routes to the Day 5 `/select` placeholder
+- [x] Successful upload routes to `/select`
 - [x] Camera option kept as a Phase 3 stub
+- [x] GitHub Pages setup left unchanged
+
+## Day 5 checklist
+
+- [x] `/select` analysis menu with A.I. ANALYSIS heading and intro copy
+- [x] Four-diamond menu: Demographics, Cosmetic Concerns, Skin Type Details, Weather
+- [x] Hover outline diamonds; only Demographics is clickable
+- [x] Demographics and Get Summary open the Day 6 `/summary` placeholder
+- [x] `/summary` reads stored Phase 2 data and redirects to `/result` when it is missing
+- [x] Back returns to the upload page
 - [x] GitHub Pages setup left unchanged
 
 ## Later phases
 
-- Days 5-8: Phase 2 analysis and demographics
+- Days 6-8: Phase 2 demographics results
 - Days 9-12: Phase 3 selfie capture
 - Days 13-14: polish and README
