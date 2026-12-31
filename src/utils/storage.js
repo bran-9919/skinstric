@@ -1,8 +1,9 @@
-const STORAGE_KEY = 'skinstric-phase-one'
+const PHASE_ONE_KEY = 'skinstric-phase-one'
+const PHASE_TWO_KEY = 'skinstric-phase-two'
 
 export function loadPhaseOneState() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY)
+    const raw = localStorage.getItem(PHASE_ONE_KEY)
     if (!raw) {
       return { name: '', location: '', submitted: false, response: null }
     }
@@ -21,7 +22,7 @@ export function loadPhaseOneState() {
 
 export function savePhaseOneState(state) {
   localStorage.setItem(
-    STORAGE_KEY,
+    PHASE_ONE_KEY,
     JSON.stringify({
       name: state.name || '',
       location: state.location || '',
@@ -29,4 +30,44 @@ export function savePhaseOneState(state) {
       response: state.response ?? null,
     }),
   )
+}
+
+export function loadPhaseTwoState() {
+  try {
+    const raw = localStorage.getItem(PHASE_TWO_KEY)
+    if (!raw) {
+      return { preview: '', demographics: null, response: null }
+    }
+
+    const parsed = JSON.parse(raw)
+    return {
+      preview: typeof parsed.preview === 'string' ? parsed.preview : '',
+      demographics: parsed.demographics ?? null,
+      response: parsed.response ?? null,
+    }
+  } catch {
+    return { preview: '', demographics: null, response: null }
+  }
+}
+
+export function savePhaseTwoState(state) {
+  try {
+    localStorage.setItem(
+      PHASE_TWO_KEY,
+      JSON.stringify({
+        preview: state.preview || '',
+        demographics: state.demographics ?? null,
+        response: state.response ?? null,
+      }),
+    )
+  } catch {
+    localStorage.setItem(
+      PHASE_TWO_KEY,
+      JSON.stringify({
+        preview: '',
+        demographics: state.demographics ?? null,
+        response: state.response ?? null,
+      }),
+    )
+  }
 }
