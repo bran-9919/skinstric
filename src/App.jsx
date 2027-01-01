@@ -4,7 +4,8 @@ import Layout from './components/Layout.jsx'
 import Landing from './pages/Landing.jsx'
 import Intro from './pages/Intro.jsx'
 import Result from './pages/Result.jsx'
-import SelectPlaceholder from './pages/SelectPlaceholder.jsx'
+import Select from './pages/Select.jsx'
+import SummaryPlaceholder from './pages/SummaryPlaceholder.jsx'
 import {
   loadPhaseOneState,
   loadPhaseTwoState,
@@ -36,7 +37,11 @@ export default function App() {
           path="/result"
           element={<Result analysis={analysis} onAnalysisChange={setAnalysis} />}
         />
-        <Route path="/select" element={<SelectPlaceholder analysis={analysis} />} />
+        <Route path="/select" element={<Select />} />
+        <Route
+          path="/summary"
+          element={<SummaryPlaceholder analysis={analysis} />}
+        />
       </Route>
     </Routes>
   )
