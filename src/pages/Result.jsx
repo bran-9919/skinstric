@@ -31,6 +31,7 @@ export default function Result({ analysis, onAnalysisChange }) {
         preview: dataUrl,
         demographics: response.data,
         response,
+        selections: null,
       })
       navigate('/select')
     } catch {
