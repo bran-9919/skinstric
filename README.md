@@ -26,7 +26,7 @@ npm run preview
 - Tailwind CSS
 - React Router
 - react-icons
-- GSAP (landing fade and hover motion)
+- GSAP (landing fade, hover motion, and page fade-ins)
 
 ## Deployment
 
@@ -103,6 +103,6 @@ npm run preview
 
 ## Later phases
 
-- Day 8: Phase 2 polish
+- Day 8: remaining Phase 2 polish
 - Days 9-12: Phase 3 selfie capture
 - Days 13-14: polish and README
