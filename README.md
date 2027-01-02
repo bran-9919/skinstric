@@ -2,7 +2,7 @@
 
 Skinstric AI is a front-end recreation of the Skinstric skin-analysis flow for Brandon's FES Work Experience 3 virtual internship.
 
-This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed. Day 4 starts Phase 2 with gallery upload and the Phase 2 API. Day 5 adds the Phase 2 analysis menu. Day 6 adds the demographics results page.
+This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed. Day 4 starts Phase 2 with gallery upload and the Phase 2 API. Day 5 adds the Phase 2 analysis menu. Day 6 adds the demographics results page. Day 7 polishes the Phase 2 flow.
 
 ## Setup
 
@@ -26,7 +26,7 @@ npm run preview
 - Tailwind CSS
 - React Router
 - react-icons
-- GSAP (landing fade and hover motion)
+- GSAP (landing fade, hover motion, and page fade-ins)
 
 ## Deployment
 
@@ -91,8 +91,18 @@ npm run preview
 - [x] Back returns to `/select`; Home returns to `/`
 - [x] GitHub Pages setup left unchanged
 
+## Day 7 checklist
+
+- [x] Upload preview appears as soon as an image is chosen and stays visible while it uploads
+- [x] File type and 8 MB size checks show a clear error and allow re-picking
+- [x] GSAP fade-ins on Phase 2 pages, skipped when `prefers-reduced-motion` is set
+- [x] Phase 2 timeout and non-200 responses show a retry message
+- [x] Direct `/select` and `/summary` visits without data redirect to the right earlier step
+- [x] Phase 1 localStorage data stays intact
+- [x] GitHub Pages setup and `404.html` fallback left unchanged
+
 ## Later phases
 
-- Days 7-8: Phase 2 polish
+- Day 8: remaining Phase 2 polish
 - Days 9-12: Phase 3 selfie capture
 - Days 13-14: polish and README
