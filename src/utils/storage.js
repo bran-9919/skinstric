@@ -36,7 +36,7 @@ export function loadPhaseTwoState() {
   try {
     const raw = localStorage.getItem(PHASE_TWO_KEY)
     if (!raw) {
-      return { preview: '', demographics: null, response: null }
+      return { preview: '', demographics: null, response: null, selections: null }
     }
 
     const parsed = JSON.parse(raw)
@@ -44,9 +44,10 @@ export function loadPhaseTwoState() {
       preview: typeof parsed.preview === 'string' ? parsed.preview : '',
       demographics: parsed.demographics ?? null,
       response: parsed.response ?? null,
+      selections: parsed.selections ?? null,
     }
   } catch {
-    return { preview: '', demographics: null, response: null }
+    return { preview: '', demographics: null, response: null, selections: null }
   }
 }
 
@@ -58,6 +59,7 @@ export function savePhaseTwoState(state) {
         preview: state.preview || '',
         demographics: state.demographics ?? null,
         response: state.response ?? null,
+        selections: state.selections ?? null,
       }),
     )
   } catch {
@@ -67,6 +69,7 @@ export function savePhaseTwoState(state) {
         preview: '',
         demographics: state.demographics ?? null,
         response: state.response ?? null,
+        selections: state.selections ?? null,
       }),
     )
   }

@@ -2,7 +2,7 @@
 
 Skinstric AI is a front-end recreation of the Skinstric skin-analysis flow for Brandon's FES Work Experience 3 virtual internship.
 
-This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed. Day 4 starts Phase 2 with gallery upload and the Phase 2 API. Day 5 adds the Phase 2 analysis menu.
+This repository is being built day by day. Day 1 covers project setup, shared layout, and the landing and intro screens. Day 2 adds the name and location form with validation. Day 3 completes Phase 1 with the API submit, localStorage, and Back/Proceed. Day 4 starts Phase 2 with gallery upload and the Phase 2 API. Day 5 adds the Phase 2 analysis menu. Day 6 adds the demographics results page.
 
 ## Setup
 
@@ -75,13 +75,24 @@ npm run preview
 - [x] `/select` analysis menu with A.I. ANALYSIS heading and intro copy
 - [x] Four-diamond menu: Demographics, Cosmetic Concerns, Skin Type Details, Weather
 - [x] Hover outline diamonds; only Demographics is clickable
-- [x] Demographics and Get Summary open the Day 6 `/summary` placeholder
+- [x] Demographics and Get Summary open `/summary`
 - [x] `/summary` reads stored Phase 2 data and redirects to `/result` when it is missing
 - [x] Back returns to the upload page
 - [x] GitHub Pages setup left unchanged
 
+## Day 6 checklist
+
+- [x] `/summary` demographics layout with Race, Age, and Sex sidebar blocks
+- [x] Center prediction and confidence ring; right list sorted descending with 2-decimal percentages
+- [x] Sidebar switches category; clicking a score updates the actual value in the sidebar
+- [x] Default actual values are the highest-confidence predictions
+- [x] User selections persist in localStorage
+- [x] Missing Phase 2 data still redirects to `/result`
+- [x] Back returns to `/select`; Home returns to `/`
+- [x] GitHub Pages setup left unchanged
+
 ## Later phases
 
-- Days 6-8: Phase 2 demographics results
+- Days 7-8: Phase 2 polish
 - Days 9-12: Phase 3 selfie capture
 - Days 13-14: polish and README

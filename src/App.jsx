@@ -5,7 +5,7 @@ import Landing from './pages/Landing.jsx'
 import Intro from './pages/Intro.jsx'
 import Result from './pages/Result.jsx'
 import Select from './pages/Select.jsx'
-import SummaryPlaceholder from './pages/SummaryPlaceholder.jsx'
+import Summary from './pages/Summary.jsx'
 import {
   loadPhaseOneState,
   loadPhaseTwoState,
@@ -40,7 +40,7 @@ export default function App() {
         <Route path="/select" element={<Select />} />
         <Route
           path="/summary"
-          element={<SummaryPlaceholder analysis={analysis} />}
+          element={<Summary analysis={analysis} onAnalysisChange={setAnalysis} />}
         />
       </Route>
     </Routes>
