@@ -1,8 +1,13 @@
+import { Navigate } from 'react-router-dom'
 import BackButton from '../components/BackButton.jsx'
 import DiamondMenu from '../components/DiamondMenu.jsx'
 import SummaryButton from '../components/SummaryButton.jsx'
 
-export default function Select() {
+export default function Select({ profile, analysis }) {
+  if (!analysis?.demographics) {
+    return <Navigate to={profile?.submitted ? '/result' : '/testing'} replace />
+  }
+
   return (
     <div className="relative bg-white">
       <div className="absolute top-10 left-8 mt-5 text-left">

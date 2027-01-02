@@ -35,12 +35,24 @@ export default function App() {
         />
         <Route
           path="/result"
-          element={<Result analysis={analysis} onAnalysisChange={setAnalysis} />}
+          element={
+            <Result
+              profile={profile}
+              analysis={analysis}
+              onAnalysisChange={setAnalysis}
+            />
+          }
         />
-        <Route path="/select" element={<Select />} />
+        <Route path="/select" element={<Select profile={profile} analysis={analysis} />} />
         <Route
           path="/summary"
-          element={<Summary analysis={analysis} onAnalysisChange={setAnalysis} />}
+          element={
+            <Summary
+              profile={profile}
+              analysis={analysis}
+              onAnalysisChange={setAnalysis}
+            />
+          }
         />
       </Route>
     </Routes>

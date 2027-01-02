@@ -48,3 +48,11 @@ a {
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow,
+  .animate-spin-slower,
+  .animate-spin-slowest {
+    animation: none;
+  }
+}

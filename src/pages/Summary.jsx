@@ -17,7 +17,7 @@ const CATEGORIES = [
   { id: 'gender', label: 'SEX' },
 ]
 
-export default function Summary({ analysis, onAnalysisChange }) {
+export default function Summary({ profile, analysis, onAnalysisChange }) {
   const demographics = analysis?.demographics
   const analysisRef = useRef(analysis)
   const [activeCategory, setActiveCategory] = useState('race')
@@ -54,7 +54,7 @@ export default function Summary({ analysis, onAnalysisChange }) {
   )
 
   if (!demographics) {
-    return <Navigate to="/result" replace />
+    return <Navigate to={profile?.submitted ? '/result' : '/testing'} replace />
   }
 
   const selectedName = selections[activeCategory]
